@@ -97,6 +97,8 @@ Forbidden by default:
 - Artificial micro-titles above headings.
 - Decorative status capsules.
 - Fake telemetry labels.
+- AI / internal telemetry strips and developer debug bars (exposing internal engine names, execution timings, latency readouts, or diagnostic counters in end-user views without an explicit diagnostics requirement).
+- Robotic template copy that surfaces irrelevant zero-state clauses or fragile Unicode symbols that risk rendering as missing-glyph boxes instead of proper visual states.
 - Fake operational labels.
 - Simulated infrastructure status text.
 - Text overlays on media unless explicitly required by the product specification.

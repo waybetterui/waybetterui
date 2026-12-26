@@ -25,6 +25,7 @@ The user interface must remain focused strictly on real content and real actions
 - Eyebrows / Kickers (top sub-headers or micro-labels placed above primary titles)
 - Decorative status capsules
 - Fake telemetry labels, operational labels, or simulated infrastructure status text
+- AI / internal telemetry strips and developer debug bars surfaced in end-user views without an explicit diagnostics requirement
 - Text overlays on media unless explicitly required by the product specification
 - Placeholder captions over images, videos, or canvas elements
 - Uppercase monospace micro-labels with wide letter spacing
@@ -61,6 +62,15 @@ Banned examples include, but are not limited to:
 - Any simulated telemetry, engine, status, or infrastructure labels
 
 Do not invent explanatory subheadings or contextual labels unless explicitly provided in the user specifications.
+
+## Prohibition of AI / Internal Telemetry Strips and Robotic Copy
+
+End-user interfaces must communicate product-level value and actionable context, never internal engineering diagnostics or AI-generated technical clutter.
+
+- **No internal telemetry or debug strips:** Never insert status bars, sub-headers, or pipe-delimited metric strips that expose internal engine names, execution timings, latency readouts, backend modes, or diagnostic counters unless the user explicitly asked for a developer diagnostics or profiling view. Surfacing internal mechanics adds visual noise, clips on smaller viewports, and makes finished software read like an unpolished prototype.
+- **Decision-oriented summaries only:** Limit summary bars to concise, user-relevant context that directly informs the user's next action (such as selection count, affected size, or the clear outcome of a completed action).
+- **Natural, human UI copy:** Write plain, outcome-oriented language. Omit clauses or counters that do not apply to the current state rather than printing rigid template strings with irrelevant zero values or artificial infrastructure jargon.
+- **Reliable state signaling over fragile glyphs:** Never rely on decorative or system-dependent Unicode symbols that can fall back to missing-glyph boxes across fonts. Express active, toggled, and selected states through intentional surface color, border contrast, underline indicators, or verified vector icons.
 
 ## Strict DOM Minimalist Architecture
 
