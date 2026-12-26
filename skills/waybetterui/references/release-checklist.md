@@ -9,6 +9,7 @@ Verify every gate below before deploying or handing off a commercial landing pag
 - [ ] Local asset and font hosting strategy verified.
 - [ ] Consent Management Platform (CMP) selected and verified if analytics or pixels are used.
 - [ ] Complete legal entity identification details collected for the footer imprint.
+- [ ] Project mode (new build vs. editing existing site) and target frontend stack/framework confirmed.
 
 ## 2. Engineering and Code Quality
 
@@ -52,6 +53,7 @@ Verify every gate below before deploying or handing off a commercial landing pag
 - [ ] Pricing, recurring billing, surcharges, and auto-renewal terms are clear and unobscured.
 - [ ] All media assets are locally hosted and commercially licensed or client-owned.
 - [ ] No unauthorized trademarked logos, payment marks, or review platform badges.
+- [ ] External UI components and motion patterns sourced through `ui-sources.md` (`llms.txt` first) where applicable, with license compatibility verified and any non-MIT code flagged.
 
 ## 7. Accessibility and Footer Disclosures
 

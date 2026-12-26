@@ -1,10 +1,10 @@
-# Production-Safe Landing Page Standard — Full Specification
+# Production-Safe Landing Page Standard: Full Specification
 
 > Back to [README.md](README.md) | Credits and acknowledgments: [waybetterui (waybetterui)](https://github.com/waybetterui)
 
 ## Mandatory pre-flight protocol
 
-Before generating, scaffolding, or writing any code for a landing page, halt execution and require the user to answer these 5 questions:
+Before generating, scaffolding, or editing any code for a landing page (whether creating from scratch or modifying an existing site), halt execution and require the user to answer these 6 questions:
 
 1. **Target Legal Jurisdiction and Regulatory Scope**  
    Which market and regulatory frameworks must this page comply with, such as EU GDPR, ePrivacy, UK GDPR, CCPA/CPRA, or a standard global baseline?
@@ -20,6 +20,9 @@ Before generating, scaffolding, or writing any code for a landing page, halt exe
 
 5. **Entity Identification and Mandatory Legal Disclosures**  
    What are the official legal entity details for the footer: business name, registered address, registration number, VAT or tax ID, and registered contact email?
+
+6. **Frontend Stack and Project Mode (New Build vs. Existing Site)**  
+   Are we building from scratch or editing an existing site, and which frontend stack, language, or framework do you want to use or keep (such as plain HTML/CSS/JS, TypeScript, React, Next.js, Vue, Nuxt, Svelte, Astro, or an existing platform)?
 
 If any answer is missing, do not proceed to implementation.
 
@@ -76,6 +79,11 @@ The UI must stay focused on real content and real actions.
 - Never build a plain, static classic navbar or recycle preset header templates across sites; reason deeply to craft custom, fluid, scroll-aware navigation and motion in the project's native stack (TypeScript, JavaScript, frameworks, or vanilla HTML and CSS).
 - Enforce strict typing, clean lifecycle cleanup, SSR/hydration safety, mobile-first 60 fps (`transform`, `opacity`), accessibility (`<button>`, `aria-expanded`, `inert`, `prefers-reduced-motion: reduce`), and zero decorative badges, pills, `//` markers, or infinite idle loops.
 - See [docs/07-navigation-and-motion.md](docs/07-navigation-and-motion.md) for the complete specification.
+
+### Login-free UI kit sources (`llms.txt`) (IMPORTANT)
+
+- **IMPORTANT:** Before creating a frontend from scratch or modifying an existing site, identify the frontend language or framework being used and consult [docs/08-ui-sources-and-llms-txt.md](docs/08-ui-sources-and-llms-txt.md) (and `skills/waybetterui/references/ui-sources.md`) first for that stack rather than inventing components from scratch.
+- Fetch `llms.txt` first for the confirmed frontend stack, inspect only targeted component pages, verify license terms (`MIT`, `Apache-2.0`, `Commons Clause`), avoid excluded/login-gated sources, and strip any prohibited decorative elements or remote CDNs before delivery.
 
 Forbidden by default:
 

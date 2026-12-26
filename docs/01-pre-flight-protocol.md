@@ -8,9 +8,9 @@ If the required legal, technical, or content information is missing, do not gene
 
 A commercial landing page is not production-ready only because it renders correctly. It is production-ready only when the code, legal disclosures, consent model, asset strategy, accessibility, and deployment conditions are all verified.
 
-## 5 Security, Legal, and Operational Intake Questions
+## 6 Security, Legal, and Technical Intake Questions
 
-Before generating, scaffolding, or writing any code for a landing page, halt execution and require the user to answer all 5 questions below:
+Before generating, scaffolding, or editing any code for a landing page (whether creating from scratch or modifying an existing site), halt execution and require the user to answer all 6 questions below:
 
 1. **Target Legal Jurisdiction and Regulatory Scope**
    Which geographic market and regulatory frameworks must this page comply with (for example, EU GDPR, ePrivacy, UK GDPR, California CCPA/CPRA, or a standard global baseline)?
@@ -26,6 +26,9 @@ Before generating, scaffolding, or writing any code for a landing page, halt exe
 
 5. **Entity Identification and Mandatory Legal Disclosures**
    What are the official legal entity details for the footer imprint: full legal business name, registered physical office address, corporate registration number, VAT or tax identification number, and official registered contact email (including certified email where legally required)?
+
+6. **Frontend Stack and Project Mode (New Build vs. Existing Site)**
+   Are we building this frontend from scratch or editing an existing site, and which frontend stack, language, or framework should be used or preserved (such as plain HTML/CSS/JS, TypeScript, React, Next.js, Vue, Nuxt, Svelte, Astro, or an existing platform)?
 
 ## Execution Gate
 

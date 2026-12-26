@@ -4,9 +4,9 @@
 
 ---
 
-## 1. Mandatory Pre-Flight Protocol: 5 Security & Compliance Questions
+## 1. Mandatory Pre-Flight Protocol: 6 Security, Compliance & Technical Questions
 
-Before generating, scaffolding, or writing any code for a landing page, you must halt execution and require the user to answer the following 5 security, legal, and operational intake questions:
+Before generating, scaffolding, or editing any code for a landing page (whether creating from scratch or modifying an existing site), you must halt execution and require the user to answer the following 6 intake questions:
 
 1. **Target Legal Jurisdiction & Regulatory Scope**  
    *Which geographic market and regulatory frameworks must this page comply with (e.g., EU GDPR / ePrivacy, UK GDPR, California CCPA/CPRA, or standard global baseline)?*
@@ -22,6 +22,9 @@ Before generating, scaffolding, or writing any code for a landing page, you must
 
 5. **Entity Identification & Mandatory Legal Disclosures**  
    *What are the official legal entity details for the footer imprint (Legal Business Name, Registered Physical Address, VAT ID / Tax Identification Number, and Official Registered Email/PEC)?*
+
+6. **Frontend Stack & Project Mode (New Build vs. Editing Existing Site)**  
+   *Are we building this frontend from scratch or editing an existing site, and which frontend stack, language, or framework do you want to use or keep (e.g., plain HTML/CSS/JS, TypeScript, React, Next.js, Vue, Nuxt, Svelte, Astro, or an existing platform)?*
 
 ---
 
